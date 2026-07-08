@@ -1237,6 +1237,96 @@ nav ul{
 }
 
 }
+
+
+
+/* FOR PRIVACY SUMMARY */
+
+.effective-date{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:18px 25px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:18px;
+
+    font-weight:600;
+
+}
+.effective-date i{
+
+    font-size:1rem;
+
+}
+
+.summary-card{
+    background:white;
+    border-radius:22px;
+    padding:40px;
+    margin-bottom:60px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+.policy-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.policy-card h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:var(--primary-dark);
+
+    margin-bottom:20px;
+
+}
+
+.policy-card ul{
+
+    padding-left:22px;
+
+    margin-top:15px;
+
+}
+
+.policy-card li{
+
+    margin-bottom:10px;
+
+}
+
+
 /* .hero-image img{
 
     width:100%;
