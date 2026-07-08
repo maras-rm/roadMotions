@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driving Instructor Companion</title>
+
+<link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <div id="nav-placeholder"></div>
+
+        <header class="page-header">
+            <h1>Progress Reports</h1>
+            <p>
+                Need a way to asses students
+                and measure progress throughout their driving journey.
+            </p>
+        </header>
+
+        <section class="content">
+            <h2 class="section-title">
+                What is a progress report?
+            </h2>
+
+            <p style="text-align: center;max-width: 800px;margin: auto;">
+                The progress report helps instructors monitor a students development
+                across every key driving skill.
+                It provides a clear structure for recording strengths, identifying
+                areas for improvement and determining readiness for practical test standards.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">
+                Understanding Progress Levels
+            </h2>
+
+            <div class="progress-levels">
+
+                <div class="timeline">
+
+                    <div class="step" onclick="showLevel(1)">
+                        <div class="step-circle">1</div>
+                        <div class="step-label">Introduced</div>
+                    </div>
+
+                    <div class="step" onclick="showLevel(2)">
+                        <div class="step-circle">2</div>
+                        <div class="step-label">Guided</div>
+                    </div>
+
+                    <div class="step" onclick="showLevel(3)">
+                        <div class="step-circle">3</div>
+                        <div class="step-label">Prompted</div>
+                    </div>
+
+                    <div class="step" onclick="showLevel(4)">
+                        <div class="step-circle">4</div>
+                        <div class="step-label">Independent</div>
+                    </div>
+
+                    <div class="step" onclick="showLevel(5)">
+                        <div class="step-circle">5</div>
+                        <div class="step-label">Test Ready</div>
+                    </div>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h3 id="level-title">
+                    Select a level
+                    </h3>
+
+                    <p id="level-description">
+                    Click a progress level above to learn what it means.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="category">
+            <h2 class="category-title"> Vehicle Knowledge</h2>
+
+            <div id="vehicle-knowledge" class="card-grid"></div>
+        </section>
+
+
+
+        <div id="footer-placeholder"></div>
+        <script src="js/components.js"></script>
+        <script src="js/competencies.js"></script>
+            <script>
+            const levels = {
+
+                    1: {
+                    title: "Level 1 - Introduced",
+                    desc: "The topic has been introduced for the first time. The student requires full instruction and guidance."
+                    },
+
+                    2: {
+                    title: "Level 2 - Guided",
+                    desc: "The student can perform parts of the skill but still relies heavily on instructor support."
+                    },
+
+                    3: {
+                    title: "Level 3 - Prompted",
+                    desc: "The student is becoming more independent but still requires occasional reminders and prompts."
+                    },
+
+                    4: {
+                    title: "Level 4 - Independent",
+                    desc: "The skill can usually be completed safely without intervention from the instructor."
+                    },
+
+                    5: {
+                    title: "Level 5 - Test Ready",
+                    desc: "The skill is consistently performed safely, confidently and independently."
+                    }
+
+                    };
+
+            function showLevel(level){
+
+                    document.getElementById("level-title").innerText =
+                    levels[level].title;
+
+                    document.getElementById("level-description").innerText =
+                    levels[level].desc;
+
+            }
+
+            // ----- SEARCH FUNCTION --------
+            // document.getElementById("searchInput")
+            // .addEventListener("keyup", function(){
+
+            // const value =
+            // this.value.toLowerCase();
+
+            // document
+            // .querySelectorAll(".accordion details")
+            // .forEach(item => {
+
+            // const text =
+            // item.innerText.toLowerCase();
+
+            // item.style.display =
+            // text.includes(value)
+            // ? "block"
+            // : "none";
+
+            // });
+
+            // });
+        </script>
+    </body>
+</html>
