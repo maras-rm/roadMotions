@@ -1238,6 +1238,32 @@ nav ul{
 
 }
 
+/* contact page support link */
+.info-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:20px;
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.info-link:hover{
+
+    gap:12px;
+
+}
 
 
 /* FOR PRIVACY SUMMARY */
